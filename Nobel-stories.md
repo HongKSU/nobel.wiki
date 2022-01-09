@@ -1,0 +1,2 @@
+### 2020 [US game theory specialists win Nobel prize in economics](https://www.theguardian.com/science/2020/oct/12/us-game-theory-specialists-win-nobel-prize-in-economics)
+* https://www.nobelprize.org/prizes/economic-sciences/2020/wilson/biographical/
